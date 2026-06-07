@@ -1,0 +1,5 @@
+{
+  "trigger": "webhook | formulario | agendamento",
+  "action": "send_email | send_whatsapp | append_sheet | create_task | http_request",
+  "params": "objeto com os parâmetros da ação"
+}

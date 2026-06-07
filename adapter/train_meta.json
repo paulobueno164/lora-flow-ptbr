@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "epochs": 3.0,
+  "lr": 0.0002,
+  "rank": 16,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "out": "C:\\projetos\\lora\\outputs\\adapter"
+}

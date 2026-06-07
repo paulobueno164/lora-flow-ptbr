@@ -1,0 +1,7 @@
+# PyTorch deve ser instalado separadamente conforme sua CUDA:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+# (ou a versão de CPU em https://pytorch.org/get-started/locally/)
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33

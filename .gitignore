@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Artefatos de treino / checkpoints / cache de modelos
+# (o adaptador final treinado fica versionado em ./adapter/)
+outputs/
+*.safetensors.tmp
+.cache/
+hf_cache/
+wandb/
+
+# Editor
+.vscode/
+.idea/
+.cursor/
+
+# Segredos
+.env
+.env.local

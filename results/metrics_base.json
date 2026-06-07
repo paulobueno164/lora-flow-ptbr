@@ -1,0 +1,37 @@
+{
+  "metrics": {
+    "n": 100,
+    "valid_json": 99.0,
+    "trigger_acc": 56.0,
+    "action_acc": 77.0,
+    "params_acc": 0.0,
+    "exact_match": 0.0
+  },
+  "samples": [
+    {
+      "instruction": "Ao receber um novo formulário, crie uma tarefa no trello chamada \"Fazer follow-up\".",
+      "gold": "{\"action\":\"create_task\",\"params\":{\"app\":\"trello\",\"title\":\"Fazer follow-up\"},\"trigger\":\"formulario\"}",
+      "pred": "```json\n{\n  \"trigger\": \"formulário\",\n  \"action\": \"create_task\",\n  \"params\": {\n    \"task_name\": \"Fazer follow-up\"\n  }\n}\n```"
+    },
+    {
+      "instruction": "Ao receber um novo formulário, faça uma requisição GET para https://api.loja.com/pedido.",
+      "gold": "{\"action\":\"http_request\",\"params\":{\"method\":\"GET\",\"url\":\"https://api.loja.com/pedido\"},\"trigger\":\"formulario\"}",
+      "pred": "{\"trigger\": \"formulario\", \"action\": \"get_pedido\", \"params\": {}}"
+    },
+    {
+      "instruction": "Assim que chegar uma resposta do formulário, mande um WhatsApp para Marina dizendo \"sua entrega está a caminho\".",
+      "gold": "{\"action\":\"send_whatsapp\",\"params\":{\"message\":\"sua entrega está a caminho\",\"to\":\"Marina\"},\"trigger\":\"formulario\"}",
+      "pred": "{\"trigger\": \"formulario\", \"action\": \"send_whatsapp\", \"params\": {\"to\": \"marina@email.com\", \"text\": \"sua entrega está a caminho\"}}"
+    },
+    {
+      "instruction": "Ao receber uma chamada de API, faça uma requisição GET para https://crm.acme.com/sync.",
+      "gold": "{\"action\":\"http_request\",\"params\":{\"method\":\"GET\",\"url\":\"https://crm.acme.com/sync\"},\"trigger\":\"webhook\"}",
+      "pred": "{\"trigger\": \"webhook\", \"action\": \"get_data\", \"params\": {\"url\": \"https://crm.acme.com/sync\"}}"
+    },
+    {
+      "instruction": "Quando alguém preencher o formulário, adicione uma linha na planilha \"Leads\".",
+      "gold": "{\"action\":\"append_sheet\",\"params\":{\"sheet\":\"Leads\"},\"trigger\":\"formulario\"}",
+      "pred": "{\"trigger\": \"formularios\", \"action\": \"adicionar_linha_planilha\", \"params\": {\"planilha\": \"Leads\"}}"
+    }
+  ]
+}
